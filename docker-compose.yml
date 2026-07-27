@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  cowrie-honeypot:
+    image: cowrie/cowrie:latest
+    container_name: cowrie_ssh_honeypot
+    ports:
+      - "2222:2222" # SSH decoy port
+      - "2223:2223" # Telnet decoy port
+    volumes:
+      - ./logs:/cowrie/cowrie-git/var/log/cowrie
+    restart: always

